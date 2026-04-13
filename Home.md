@@ -4,3 +4,4 @@ Welcome to the Heroes wiki!
 * [[Manual de usuario]]
 * Guía de instalación
 * FAQs
+* [[Requisitos técnicos]]

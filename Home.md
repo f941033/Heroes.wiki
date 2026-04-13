@@ -1,6 +1,6 @@
 Welcome to the Heroes wiki!
 
 **Índice:**
-* Manual de usuario
+* [[Manual de usuario]]
 * Guía de instalación
 * FAQs
